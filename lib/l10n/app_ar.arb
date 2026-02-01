@@ -1,0 +1,21 @@
+{
+  "appTitle": "تطبيق الطقس",
+  "home": "الرئيسية",
+  "settings": "الإعدادات",
+  "profile": "الملف الشخصي",
+  "language": "اللغة",
+  "theme": "المظهر",
+  "lightMode": "الوضع الفاتح",
+  "darkMode": "الوضع الداكن",
+  "userName": "جون دو",
+  "userEmail": "john.doe@example.com",
+  "fetchData": "جلب حالة الطقس",
+  "loading": "جاري جلب بيانات الطقس...",
+  "error": "حدث خطأ ما",
+  "noData": "لا توجد بيانات للطقس",
+  "humidity": "الرطوبة",
+  "windSpeed": "سرعة الرياح",
+  "searchCity": "ابحث عن مدينة",
+  "celsius": "°م",
+  "@@locale": "ar"
+}

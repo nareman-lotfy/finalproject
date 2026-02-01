@@ -1,0 +1,21 @@
+{
+  "appTitle": "Aplicación Meteorológica",
+  "home": "Inicio",
+  "settings": "Configuración",
+  "profile": "Perfil",
+  "language": "Idioma",
+  "theme": "Tema",
+  "lightMode": "Modo Claro",
+  "darkMode": "Modo Oscuro",
+  "userName": "Juan Pérez",
+  "userEmail": "juan.perez@example.com",
+  "fetchData": "Obtener Clima",
+  "loading": "Obteniendo datos meteorológicos...",
+  "error": "Ocurrió un error",
+  "noData": "No se encontraron datos meteorológicos",
+  "humidity": "Humedad",
+  "windSpeed": "Velocidad del Viento",
+  "searchCity": "Buscar Ciudad",
+  "celsius": "°C",
+  "@@locale": "es"
+}

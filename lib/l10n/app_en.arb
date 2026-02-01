@@ -1,0 +1,21 @@
+{
+  "appTitle": "Weather App",
+  "home": "Home",
+  "settings": "Settings",
+  "profile": "Profile",
+  "language": "Language",
+  "theme": "Theme",
+  "lightMode": "Light Mode",
+  "darkMode": "Dark Mode",
+  "userName": "John Doe",
+  "userEmail": "john.doe@example.com",
+  "fetchData": "Fetch Weather",
+  "loading": "Fetching weather data...",
+  "error": "An error occurred",
+  "noData": "No weather data found",
+  "humidity": "Humidity",
+  "windSpeed": "Wind Speed",
+  "searchCity": "Search City",
+  "celsius": "°C",
+  "@@locale": "en"
+}
